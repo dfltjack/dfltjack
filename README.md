@@ -2,7 +2,7 @@
 
 ###
 
-<p align="left">- C# Developer<br>- Information Systems Graduating<br>- Begginer Programmer<br>- Soldier At @AMAN 
+<p align="left"> 
 - Analista de TI Júnior <br>
 - Suporte <br>
 - Redes <br>
